@@ -1,0 +1,14 @@
+# Ignore ML model files
+*.pt
+
+# Ignore training outputs
+runs/
+datasets/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
