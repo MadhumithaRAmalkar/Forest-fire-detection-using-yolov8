@@ -1,5 +1,6 @@
+# 🔥 Smart Real-Time Forest Fire & Smoke Detection System  
+> YOLOv8-powered computer vision system for detecting fire and smoke from images, videos, and live camera feeds.
 
-# 🔥 DL Based Real-Time Forest Fire Detection from Live Feed  
 <p align="center">
 
   <a href="https://opensource.org/licenses/Apache-2.0">
@@ -20,12 +21,12 @@
 
 **Keywords:** Forest Fire Detection, Real-Time Fire Monitoring, YOLOv8 Fire Detection, Smoke Detection AI, Computer Vision Wildfire System, Fire Alert System, Live Feed Fire Detection, Flask Fire Detection App, Telegram Fire Alert, Wildfire Prevention AI, Deep Learning Fire Detection  
 
-A powerful computer vision system that leverages **YOLOv8** for detecting **fire** and **smoke** from:  
+A computer vision–based solution that uses **YOLOv8** to identify **fire** and **smoke** across multiple input sources:  
 - 🌄 Uploaded images  
 - 🎥 Video streams  
 - 🎦 Live webcam feed  
 
-Alerts are sent in real time using **Telegram Bot API** when fire confidence exceeds a critical threshold.
+Alerts can be sent in real time using **Telegram Bot API** when fire confidence exceeds a defined threshold.
 
 ---
 
@@ -45,7 +46,7 @@ Alerts are sent in real time using **Telegram Bot API** when fire confidence exc
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/ThilakAmalkar/fire-results/main/fireOutputs/Screenshot%202025-05-24%20191706.png" width="65%" />
-  <h2>📡 Real-Time Detection and Alert System</h2>
+  <h2>📡 Live Detection & Alert Dashboard</h2>
 
 <table>
   <tr>
@@ -55,14 +56,14 @@ Alerts are sent in real time using **Telegram Bot API** when fire confidence exc
     </td>
     <td align="center" width="50%">
       <img src="https://raw.githubusercontent.com/ThilakAmalkar/fire-results/main/fireOutputs/msg.jpg" width="80%" style="border: 1px solid #ccc; border-radius: 8px;" />
-      <p><strong>Telegram Fire Alert Notification</strong></p>
+      <p><strong>Telegram Alert Notification</strong></p>
     </td>
   </tr>
 </table>
 
 <blockquote>
 ⚠️ Fire alerts are triggered when fire is detected with confidence > 0.75  
-💬 Alerts are delivered instantly via <strong>Telegram Bot</strong>
+💬 Alerts can be delivered via <strong>Telegram Bot</strong>
 </blockquote>
 </div>
 
@@ -104,46 +105,10 @@ Alerts are sent in real time using **Telegram Bot API** when fire confidence exc
 ## 🛠️ How to Run Locally
 
 ```bash
-# Clone the repository
-git clone https://github.com/thilak-r/Forest-fire-detection.git
-cd Forest-fire-detection
+git clone https://github.com/MadhumithaRAmalkar/Forest-fire-detection-using-yolov8.git
+cd Forest-fire-detection-using-yolov8
 
-# (Optional) Create a virtual environment
 python -m venv venv
-
-# Activate the environment
-# Windows:
-venv\Scripts\activate
-# macOS/Linux:
-source venv/bin/activate
-
-# Install dependencies
+venv\Scripts\activate   # Windows
 pip install -r requirements.txt
-
-# Run the Flask app
 python app.py
-````
-
----
-
-## 📚 References & Resources
-
-📂 Dataset: [DFireDataset](https://github.com/gaiasd/DFireDataset)
-📖 Article: [Stay Ahead of the Flames – Wildfire Detection with YOLOv8](https://medium.com/institute-of-smart-systems-and-ai/stay-ahead-of-the-flames-a-comprehensive-guide-to-wildfire-prevention-with-yolov8-3eb8edd1121a)
-
-## ✅ Keywords
-- Forest Fire Detection System  
-- Real-Time Fire Detection  
-- YOLOv8 Fire and Smoke Detection  
-- Wildfire Monitoring AI  
-- Fire Alert System Telegram  
-- Deep Learning Fire Detection  
-- Computer Vision Forest Safety  
-- Smoke Detection from Live Feed  
-- Flask Fire Detection App  
-- AI-based Fire Prevention  
-- Wildfire Early Warning System  
-- Image and Video Fire Detection  
-- Live Webcam Fire Detection  
-- Fire Detection Dataset  
-- Smart Surveillance Fire Detection  
